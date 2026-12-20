@@ -1,71 +1,9 @@
-<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Автомобильный блог СТО «Рыжий Кит» из Темиртау: ремонт, обслуживание, советы и истории из мастерской.">
-<title>СТО «Рыжий Кит» — автомобильный блог</title>
-<style>
-:root{--orange:#ff6a00;--dark:#101114;--panel:#191b20;--paper:#f4f4f1;--muted:#aeb2ba}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--dark);color:#fff;font-family:Arial,Helvetica,sans-serif}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
-header{position:sticky;top:0;z-index:5;background:#101114ed;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff18}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand img{width:230px;max-height:58px;object-fit:contain;object-position:left center}
-nav{display:flex;gap:24px;font-size:14px;color:#ddd}nav a:hover{color:var(--orange)}
-.hero{padding:70px 0 64px;background:radial-gradient(ellipse at 80% 40%,#ff6a002b,transparent 34%),linear-gradient(120deg,#101114,#202228)}
-.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
-.kicker{font-size:12px;letter-spacing:3px;color:var(--orange);font-weight:800;text-transform:uppercase}
-h1{font-size:clamp(40px,6vw,68px);line-height:.98;letter-spacing:-2px;margin:16px 0}
-h1 span{color:var(--orange)}.intro{font-size:18px;line-height:1.65;color:#c6c9ce;max-width:620px}
-.cta{display:inline-block;margin-top:18px;padding:14px 21px;background:var(--orange);color:#111;border-radius:9px;font-weight:800}
-.hero-logo{display:flex;justify-content:center}.hero-logo img{width:min(340px,100%);border-radius:50%;box-shadow:0 18px 70px #0008}
-section{padding:65px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:25px}
-h2{font-size:clamp(30px,4vw,42px);margin:10px 0}.muted{color:var(--muted);line-height:1.6}
-.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
-.cat{background:var(--panel);border:1px solid #ffffff13;padding:20px;border-radius:13px}.cat b{display:block;margin:10px 0 5px}.cat span{font-size:13px;color:var(--muted)}
-.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.post{background:var(--panel);border:1px solid #ffffff16;border-radius:15px;overflow:hidden}
-.post-top{height:145px;background:linear-gradient(135deg,#3a2115,#17191e);display:grid;place-items:center;font-size:48px}
-.post-body{padding:21px}.tag{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:var(--orange);font-weight:800}
-.post h3{font-size:20px;line-height:1.25;margin:10px 0}.post p{font-size:14px;line-height:1.55;color:#b9bdc5}
-.about{background:#191b20}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.address{border:1px solid #ffffff20;border-radius:14px;padding:25px;background:#111318}.address strong{color:var(--orange)}
-footer{padding:25px 0;border-top:1px solid #ffffff1a;color:#9da2aa;font-size:13px}
-@media(max-width:760px){.nav{height:auto;min-height:70px;flex-wrap:wrap;padding:10px 0}.brand img{width:190px}nav{width:100%;justify-content:space-between;gap:10px;font-size:13px;padding-bottom:9px}.hero{padding:48px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-logo img{width:220px}.categories{grid-template-columns:repeat(2,1fr)}.posts{grid-template-columns:1fr}.section-head{display:block}}
-</style></head>
-<body>
-<header><div class="wrap nav">
-<a class="brand" href="#"><img src="assets/logo-horizontal.png" alt="СТО Рыжий Кит"></a>
-<nav><a href="#blog">Блог</a><a href="#topics">Темы</a><a href="#about">О проекте</a><a href="#contacts">Контакты</a></nav>
-</div></header>
-<main>
-<div class="hero"><div class="wrap hero-grid">
-<div><div class="kicker">Автомобильный блог из Темиртау</div>
-<h1>Машины, ремонт<br><span>и опыт без секретов.</span></h1>
-<p class="intro">Привет! Это блог СТО «Рыжий Кит». Здесь будем говорить об автомобилях простым языком: разбирать ремонты, делиться полезными советами, показывать работу мастерской и рассказывать интересные истории.</p>
-<a class="cta" href="#blog">Читать блог ↓</a></div>
-<div class="hero-logo"><img src="assets/logo-square.png" alt="Эмблема Рыжего Кита"></div>
-</div></div>
-
-<section id="topics"><div class="wrap"><div class="kicker">О чём будем писать</div><h2>Темы блога</h2>
-<div class="categories">
-<div class="cat">🔧<b>Ремонт автомобилей</b><span>Неисправности, диагностика и решения</span></div>
-<div class="cat">🛠️<b>Советы мастера</b><span>Практические рекомендации водителям</span></div>
-<div class="cat">📸<b>Жизнь СТО</b><span>Рабочие будни и истории из сервиса</span></div>
-<div class="cat">🚗<b>Мир автомобилей</b><span>Интересные факты и личное мнение</span></div>
-</div></div></section>
-
-<section id="blog" style="background:#15171b"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Новые публикации</div><h2>Блог «Рыжий Кит»</h2><p class="muted">Первые темы для будущих статей. Их можно заменить твоими реальными историями и фотографиями.</p></div></div>
-<div class="posts">
-<article class="post"><div class="post-top">🔍</div><div class="post-body"><div class="tag">Диагностика</div><h3>С чего начать, если машина ведёт себя непривычно?</h3><p>Поговорим о первых признаках неисправностей и почему не стоит откладывать проверку автомобиля.</p></div></article>
-<article class="post"><div class="post-top">⚙️</div><div class="post-body"><div class="tag">Обслуживание</div><h3>Почему важно следить за техническими жидкостями</h3><p>Масло и другие жидкости помогают узлам автомобиля работать правильно. Разберём, на что обращать внимание.</p></div></article>
-<article class="post"><div class="post-top">🧰</div><div class="post-body"><div class="tag">Из жизни СТО</div><h3>Один рабочий день в «Рыжем Ките»</h3><p>Здесь будут фотографии выполненных работ, интересные случаи и заметки из мастерской.</p></div></article>
-</div></div></section>
-
-<section id="about"><div class="wrap about-grid"><div><div class="kicker">О проекте</div><h2>Просто о ремонте и машинах</h2><p class="muted">Этот блог ведётся от имени СТО «Рыжий Кит» в Темиртау. Здесь будут появляться заметки о ремонте двигателя, ходовой части, коробки передач, сварочных работах, обслуживании и автомобильной жизни.</p></div>
-<div class="address" id="contacts"><div class="kicker">Где нас найти</div><h2>СТО «Рыжий Кит»</h2><p>📍 <strong>Темиртау, мкр. Горка Дружбы, 37</strong></p><p class="muted">Телефон пока не публикуем.</p><a class="cta" href="https://www.google.com/maps/search/?api=1&query=Горка+Дружбы+37,+Темиртау,+Казахстан" target="_blank" rel="noopener">Маршрут на карте</a></div>
-</div></section>
-</main>
-<footer><div class="wrap">© 2026 СТО «Рыжий Кит» · Темиртау · Автомобильный блог 🐳</div></footer>
-</body></html>
+[
+  {
+    "title": "С чего начать, если машина ведёт себя непривычно?",
+    "tag": "Диагностика",
+    "emoji": "🔍",
+    "file": "posts/diagnostika.html",
+    "desc": "Поговорим о первых признаках неисправностей и почему не стоит откладывать проверку."
+  }
+]
